@@ -65,8 +65,7 @@ export default function EventDetail() {
   const prev = idx > 0 ? EVENTS[idx - 1] : null
   const next = idx >= 0 && idx < EVENTS.length - 1 ? EVENTS[idx + 1] : null
 
-  // Split title for grad highlight
-  const titleParts = event.title.split(event.titleGrad)
+  // Event hero uses plain title text (gradient was hard to read on bright hero art)
 
   return (
     <>
@@ -81,9 +80,7 @@ export default function EventDetail() {
             전체 프로그램으로
           </Link>
           <div className="event-hero__tag">{event.num}, {event.tag}</div>
-          <h1 className="event-hero__title">
-            {titleParts[0]}<span className="grad">{event.titleGrad}</span>{titleParts[1] || ''}
-          </h1>
+          <h1 className="event-hero__title">{event.title}</h1>
           <p className="event-hero__sub">{event.sub}</p>
           <div className="event-hero__meta">
             <span className="chip">
