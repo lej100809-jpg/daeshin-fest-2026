@@ -35,12 +35,21 @@ function makeIcon(cat) {
 
 export default function BoothMap() {
   const [booths, setBooths] = useState(null)
+  const [error, setError] = useState(null)
   const [filter, setFilter] = useState('ALL')
   useReveal()
   useScrollProgress()
 
   useEffect(() => {
-    supabase.from('booths').select('*').order('id').then(({ data }) => setBooths(data || []))
+    supabase
+      .from('booths')
+      .select('*')
+      .order('id')
+      .then(({ data, error }) => {
+        if (error) setError(error.message)
+        else setBooths(data || [])
+      })
+      .catch((e) => setError(String(e)))
   }, [])
 
   const filtered = booths ? (filter === 'ALL' ? booths : booths.filter((b) => b.cat === filter)) : []
@@ -78,22 +87,31 @@ export default function BoothMap() {
           ))}
         </div>
 
-        <div className="reveal" style={{ borderRadius: 22, overflow: 'hidden', border: '1px solid var(--line)', height: 480 }}>
-          <MapContainer center={center} zoom={17} style={{ height: '100%', width: '100%', background: '#0b0d14' }}>
-            <TileLayer
-              url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
-              attribution='&copy; OpenStreetMap & CARTO'
-            />
-            {filtered.map((b) => (
-              <Marker key={b.id} position={[b.lat, b.lng]} icon={makeIcon(b.cat)}>
-                <Popup>
-                  <strong>{b.name}</strong><br />
-                  <span style={{ fontSize: 12, color: '#888' }}>{b.cat}</span><br />
-                  {b.desc}
-                </Popup>
-              </Marker>
-            ))}
-          </MapContainer>
+        <div className="reveal" style={{ borderRadius: 22, overflow: 'hidden', border: '1px solid var(--line)', height: 480, background: '#0b0d14' }}>
+          {error ? (
+            <div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ff6b8a', textAlign: 'center', padding: 24 }}>부스 데이터를 불러오지 못했어요.<br />{error}</div>
+          ) : booths === null ? (
+            <div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-mute)' }}>불러오는 중...</div>
+          ) : booths.length === 0 ? (
+            <div style={{ height: '100%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--text-mute)' }}>부스 데이터가 없습니다.</div>
+          ) : (
+            <MapContainer center={center} zoom={17} style={{ height: '100%', width: '100%', background: '#0b0d14' }}>
+              <TileLayer
+                url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+                attribution='&copy; OpenStreetMap contributors'
+                maxZoom={19}
+              />
+              {filtered.map((b) => (
+                <Marker key={b.id} position={[b.lat, b.lng]} icon={makeIcon(b.cat)}>
+                  <Popup>
+                    <strong>{b.name}</strong><br />
+                    <span style={{ fontSize: 12, color: '#888' }}>{b.cat}</span><br />
+                    {b.desc}
+                  </Popup>
+                </Marker>
+              ))}
+            </MapContainer>
+          )}
         </div>
 
         <div className="booths stagger" style={{ marginTop: 32, gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))' }}>
