@@ -1,9 +1,15 @@
 # Dependencies
 web/node_modules/
 web/.vite/
+web/server/node_modules/
 
 # Build output
 web/dist/
+
+# Env files (contain secrets)
+.env
+web/server/.env
+*.env.local
 
 # Skills & agent metadata
 .agents/
