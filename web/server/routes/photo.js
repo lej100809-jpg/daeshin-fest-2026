@@ -1,7 +1,7 @@
 import { Router } from 'express'
 import sharp from 'sharp'
 import { supabase } from '../lib/supabaseAdmin.js'
-import { authRequired, adminRequired } from '../lib/auth.js'
+import { supabaseAuthed } from '../lib/supabaseAuthMiddleware.js'
 
 const router = Router()
 
@@ -26,7 +26,7 @@ router.get('/', async (req, res) => {
 
 // POST /api/photo/upload — admin uploads photo (multipart: file + caption)
 // Receives raw image buffer in body (Content-Type: image/*), resizes, uploads to storage
-router.post('/upload', authRequired, adminRequired, async (req, res) => {
+router.post('/upload', supabaseAuthed, async (req, res) => {
   try {
     const caption = req.query.caption || req.headers['x-caption'] || '축제 사진'
     const contentType = req.headers['content-type'] || ''
@@ -72,7 +72,7 @@ router.post('/upload', authRequired, adminRequired, async (req, res) => {
 })
 
 // DELETE /api/photo/:id — admin deletes photo
-router.delete('/:id', authRequired, adminRequired, async (req, res) => {
+router.delete('/:id', supabaseAuthed, async (req, res) => {
   try {
     const id = Number(req.params.id)
     const { data, error: findErr } = await supabase

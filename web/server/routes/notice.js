@@ -1,6 +1,6 @@
 import { Router } from 'express'
 import { supabase } from '../lib/supabaseAdmin.js'
-import { authRequired, adminRequired } from '../lib/auth.js'
+import { supabaseAuthed } from '../lib/supabaseAuthMiddleware.js'
 
 const router = Router()
 
@@ -20,7 +20,7 @@ router.get('/', async (req, res) => {
 })
 
 // POST /api/notice — admin creates notice
-router.post('/', authRequired, adminRequired, async (req, res) => {
+router.post('/', supabaseAuthed, async (req, res) => {
   try {
     const { title, body, priority, is_pinned } = req.body || {}
     if (!title) return res.status(400).json({ error: 'title이 필요합니다' })
@@ -42,7 +42,7 @@ router.post('/', authRequired, adminRequired, async (req, res) => {
 })
 
 // PATCH /api/notice/:id — admin updates notice
-router.patch('/:id', authRequired, adminRequired, async (req, res) => {
+router.patch('/:id', supabaseAuthed, async (req, res) => {
   try {
     const id = Number(req.params.id)
     const { title, body, priority, is_pinned } = req.body || {}
@@ -60,7 +60,7 @@ router.patch('/:id', authRequired, adminRequired, async (req, res) => {
 })
 
 // DELETE /api/notice/:id — admin deletes notice
-router.delete('/:id', authRequired, adminRequired, async (req, res) => {
+router.delete('/:id', supabaseAuthed, async (req, res) => {
   try {
     const id = Number(req.params.id)
     const { error } = await supabase.from('festival_notices').delete().eq('id', id)
