@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026년 대전대신고등학교 축제 — DAESHIN FEST 2026</title>
+<meta name="description" content="2026년 대전대신고등학교 축제. 10월 16일(금) ~ 17일(토). 개막 공연, 푸드 & 부스, 학생 전시, 스포츠 대회, 가요제, 불꽃놀이 피날레.">
+
+<link rel="stylesheet" as="style" crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="orb-layer" aria-hidden="true">
+  <div class="orb orb--1"></div>
+  <div class="orb orb--2"></div>
+  <div class="orb orb--3"></div>
+</div>
+
+<!-- ===================== NAV ===================== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="brand" aria-label="대신고 축제 홈">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name"><b>DAESHIN</b><span>FEST 2026</span></span>
+    </a>
+    <nav class="nav__links" aria-label="primary">
+      <a href="#program">프로그램</a>
+      <a href="#cards">이벤트</a>
+      <a href="#manifesto">소개</a>
+      <a href="#footer">오시는 길</a>
+    </nav>
+    <div class="nav__cta">
+      <span class="badge-date"><span class="dot"></span>10.16 — 17, 2026</span>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOverlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line class="line" x1="4" y1="7"  x2="20" y2="7"/>
+          <line class="line" x1="4" y1="12" x2="20" y2="12"/>
+          <line class="line" x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menuOverlay" role="dialog" aria-modal="true" aria-label="사이트 메뉴">
+  <div class="menu-panel">
+    <button class="menu-panel__close" id="menuClose" aria-label="메뉴 닫기">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/>
+      </svg>
+    </button>
+    <div class="menu-panel__label">Festival Menu</div>
+    <ul class="menu-list">
+      <li><a href="#hero"      data-close><span class="idx">01</span>홈</a></li>
+      <li><a href="#manifesto" data-close><span class="idx">02</span>축제 소개</a></li>
+      <li><a href="#cards"     data-close><span class="idx">03</span>이벤트</a></li>
+      <li><a href="#program"   data-close><span class="idx">04</span>프로그램</a></li>
+      <li><a href="#footer"    data-close><span class="idx">05</span>오시는 길</a></li>
+    </ul>
+    <div class="menu-foot">
+      대전대신고등학교 학생회 주최<br>
+      2026.10.16(금) ~ 17(토), 대전광역시 서구
+    </div>
+  </div>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="hero">
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="d-badge" aria-label="축제까지 3일 남음">
+    <span class="d-badge__pulse" aria-hidden="true"></span>
+    <span class="d-badge__text">
+      <span class="d-badge__label">축제까지</span>
+      <span class="d-badge__num">D-3</span>
+    </span>
+  </div>
+  <div class="hero__eyebrow">
+    <span class="dot"></span>
+    <span>대전대신고등학교, 2026년 가을 축제</span>
+  </div>
+  <h1 class="hero__title">
+    <span class="l"><span>2026년</span></span>
+    <span class="l"><span>대전대신고등학교</span></span>
+    <span class="l"><span class="grad">가을 축제</span></span>
+  </h1>
+  <p class="hero__sub">
+    무대 위에서 빛나는 학생들, 골목마다 펼쳐지는 부스, 복도를 가득 채운 전시.
+    이틀 동안 학교가 하나의 축제 공간이 됩니다.
+  </p>
+  <div class="hero__meta">
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+      10월 16일(금) — 17일(토)
+    </span>
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      대전대신고등학교 운동장, 교내
+    </span>
+    <span class="chip">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      <b>6개 프로그램</b>, 이틀간 진행
+    </span>
+  </div>
+  <div class="hero__cta">
+    <a href="#cards" class="btn btn--primary">
+      프로그램 보기
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <a href="#footer" class="btn btn--ghost">오시는 길</a>
+  </div>
+  <div class="scrollcue" aria-hidden="true">
+    <span class="bar"></span>
+    Scroll
+  </div>
+</section>
+
+<!-- ===================== MANIFESTO ===================== -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto__inner">
+    <div class="reveal reveal--left">
+      <div class="kicker">축제 소개</div>
+      <p class="manifesto__lead">
+        한 해를 만들어 온 학생들이 <em>직접 기획하고, 직접 무대에 오르는</em>
+        이틀. 공연과 부스, 전시가 하나로 이어지는 학교 안의 축제입니다.
+      </p>
+    </div>
+    <div class="reveal reveal--right" data-delay="150">
+      <p class="manifesto__text">
+        동아리와 학급이 준비한 30개 넘는 프로그램이 교정 곳곳에서 동시에 열립니다.
+        낮에는 부스와 전시를 둘러보고, 밤에는 학생들이 직접 꾸린 메인 무대가 시작됩니다.
+        누구나 관객이고, 누구도 주인공이 될 수 있습니다.
+      </p>
+      <div class="manifesto__stats">
+        <div class="stat"><div class="stat__num">50+</div><div class="stat__label">운영 부스</div></div>
+        <div class="stat"><div class="stat__num">30+</div><div class="stat__label">공연 팀</div></div>
+        <div class="stat"><div class="stat__num">6</div><div class="stat__label">메인 프로그램</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CARDS ===================== -->
+<section class="section" id="cards">
+  <div class="section__head reveal reveal--up">
+    <div class="kicker" id="program">축제 프로그램</div>
+    <h2 class="section__title">여섯 가지로 펼쳐지는 <span class="grad">이틀의 축제</span></h2>
+    <p class="section__sub">무대, 부스, 전시, 스포츠, 가요제, 피날레. 여섯 축이 교내 전역에서 이틀간 돌아갑니다.</p>
+  </div>
+
+  <div class="cards">
+    <!-- Card 1: Opening -->
+    <article class="card card--perf reveal reveal--up" data-delay="0" data-slug="opening" data-title="개막 공연 & 밤무대">
+      <div class="card__shell">
+      <div class="card__media">
+        <div class="card__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+        <span class="card__num">01 / 06</span>
+        <span class="card__tag">공연</span>
+      </div>
+      <div class="card__body">
+        <h3 class="card__title">개막 공연 & 밤무대</h3>
+        <p class="card__desc">밴드 동아리와 댄스팀, 보컬 무대가 이어지는 개막 공연. 축제 첫날 밤, 학생들이 직접 꾸린 메인 무대가 운동장을 채웁니다.</p>
+        <ul class="card__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>밴드, 댄스, 보컬, 랩 무대</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>학생 MC가 진행하는 오프닝</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>전교생 참여 피날레</li>
+        </ul>
+        <div class="card__foot">
+          <div class="card__when"><b>10.16 금, 18:00 — 21:00</b>운동장 메인 스테이지</div>
+          <a href="event-opening.html" class="card__link">자세히</a>
+        </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- Card 2: Food -->
+    <article class="card card--food reveal reveal--left" data-delay="120" data-slug="food" data-title="푸드 부스 & 게임존">
+      <div class="card__shell">
+      <div class="card__media">
+        <div class="card__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+        <span class="card__num">02 / 06</span>
+        <span class="card__tag">부스</span>
+      </div>
+      <div class="card__body">
+        <h3 class="card__title">푸드 부스 & 게임존</h3>
+        <p class="card__desc">학급별로 꾸린 주점과 푸드트럭, 체험 부스가 교내 골골이 펼쳐집니다. 닭꼬치부터 떡볶이까지, 한 바퀴 돌면 배가 부릅니다.</p>
+        <ul class="card__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>학급 주점, 푸드트럭 12대</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>타임어택 게임존 & 탈출 부스</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>굿즈 & 리플렛 판매</li>
+        </ul>
+        <div class="card__foot">
+          <div class="card__when"><b>10.16 — 17, 10:00 — 17:00</b>교내 중정, 본관 앞 골목</div>
+          <a href="event-food.html" class="card__link">자세히</a>
+        </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- Card 3: Exhibition -->
+    <article class="card card--exh reveal reveal--right" data-delay="240" data-slug="exhibition" data-title="학생 전시 & 동아리 발표">
+      <div class="card__shell">
+      <div class="card__media">
+        <div class="card__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+        <span class="card__num">03 / 06</span>
+        <span class="card__tag">전시</span>
+      </div>
+      <div class="card__body">
+        <h3 class="card__title">학생 전시 & 동아리 발표</h3>
+        <p class="card__desc">미술반 그림부터 과학부 실험 쇼, 사진동아리 아카이브까지. 복도를 따라 학생들이 한 해 동안 만든 결과물이 전시됩니다.</p>
+        <ul class="card__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>미술, 사진, 공예 전시</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>과학부 실험 쇼 & 터치존</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>동아리 결과 발표 & 포트폴리오</li>
+        </ul>
+        <div class="card__foot">
+          <div class="card__when"><b>10.16 — 17, 10:00 — 18:00</b>본관 1-2층 복도 전시공간</div>
+          <a href="event-exhibition.html" class="card__link">자세히</a>
+        </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- Card 4: Sports (NEW) -->
+    <article class="card card--sports reveal reveal--right" data-delay="0" data-slug="sports" data-title="스포츠 대회">
+      <div class="card__shell">
+      <div class="card__media">
+        <div class="card__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+        <span class="card__num">04 / 06</span>
+        <span class="card__tag">스포츠</span>
+      </div>
+      <div class="card__body">
+        <h3 class="card__title">스포츠 대회</h3>
+        <p class="card__desc">축구, 농구, 줄다리기까지. 학년 대항 토너먼트가 둘째 날 오전 운동장과 체육관에서 펼쳐집니다. 응원전도 함께.</p>
+        <ul class="card__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>축구, 농구, 줄다리기 토너먼트</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>학년 대항 응원전</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>결승전 시상식</li>
+        </ul>
+        <div class="card__foot">
+          <div class="card__when"><b>10.17 토, 09:00 — 15:00</b>운동장, 체육관</div>
+          <a href="event-sports.html" class="card__link">자세히</a>
+        </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- Card 5: Singing (NEW) -->
+    <article class="card card--singing reveal reveal--up" data-delay="120" data-slug="singing" data-title="학생 가요제">
+      <div class="card__shell">
+      <div class="card__media">
+        <div class="card__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+        <span class="card__num">05 / 06</span>
+        <span class="card__tag">가요제</span>
+      </div>
+      <div class="card__body">
+        <h3 class="card__title">학생 가요제</h3>
+        <p class="card__desc">노래와 기타, 반주와 댄스까지. 예선을 거친 학생들이 강당 무대에 오르는 정식 가요제. 관객 투표로 대상이 결정됩니다.</p>
+        <ul class="card__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>솔로, 듀엣, 밴드 참가</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>관객 실시간 투표</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>대상, 최우수, 우수 시상</li>
+        </ul>
+        <div class="card__foot">
+          <div class="card__when"><b>10.17 토, 16:00 — 18:00</b>강당 오디토리움</div>
+          <a href="event-singing.html" class="card__link">자세히</a>
+        </div>
+      </div>
+      </div>
+    </article>
+
+    <!-- Card 6: Finale (NEW) -->
+    <article class="card card--finale reveal reveal--left" data-delay="240" data-slug="finale" data-title="불꽃놀이 피날레">
+      <div class="card__shell">
+      <div class="card__media">
+        <div class="card__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+        <span class="card__num">06 / 06</span>
+        <span class="card__tag">피날레</span>
+      </div>
+      <div class="card__body">
+        <h3 class="card__title">불꽃놀이 피날레</h3>
+        <p class="card__desc">축제의 마지막을 장식하는 불꽃놀이. 운동장 위로 펼쳐지는 25분간의 쇼와 함께 이틀의 축제가 마무리됩니다.</p>
+        <ul class="card__list">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>25분 불꽃놀이 쇼</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>클로징 공연 동시 진행</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg>전교생 에필로그</li>
+        </ul>
+        <div class="card__foot">
+          <div class="card__when"><b>10.17 토, 20:00 — 20:30</b>운동장</div>
+          <a href="event-finale.html" class="card__link">자세히</a>
+        </div>
+      </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer" id="footer">
+  <div class="footer__inner stagger">
+    <div class="footer__brand">
+      <a href="index.html" class="brand">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name"><b>DAESHIN</b><span>FEST 2026</span></span>
+      </a>
+      <p>대전대신고등학교 학생회가 주최하고 학생들이 직접 기획한 2026 가을 축제. 이틀간 학교가 하나의 무대가 됩니다.</p>
+    </div>
+    <div class="footer__col">
+      <h4>축제</h4>
+      <ul>
+        <li><a href="#cards">이벤트</a></li>
+        <li><a href="#program">프로그램</a></li>
+        <li><a href="#manifesto">축제 소개</a></li>
+        <li><a href="#">타임라인</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>학교</h4>
+      <ul>
+        <li><a href="#">대전대신고등학교</a></li>
+        <li><a href="#">학생회</a></li>
+        <li><a href="#">동아리</a></li>
+        <li><a href="#">학교 소식</a></li>
+      </ul>
+    </div>
+    <div class="footer__col">
+      <h4>오시는 길</h4>
+      <ul>
+        <li><a href="#">대전광역시 서구</a></li>
+        <li><a href="#">버스 / 지하철 안내</a></li>
+        <li><a href="#">주차 안내</a></li>
+        <li><a href="#">문의하기</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 대전대신고등학교 학생회. All rights reserved.</span>
+    <div class="socials" aria-label="소셜 링크">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3l-7 8 8 10h-6.2l-4.5-5.7L5 21H2l7.5-8.6L2 3h6.3l4 5.4L17.5 3zm-1 16h1.7L7.6 4.8H5.8L16.5 19z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="supabase-config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

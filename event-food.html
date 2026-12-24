@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>푸드 부스 & 게임존 — 2026 대전대신고등학교 축제</title>
+<meta name="description" content="2026 대전대신고 축제 푸드 부스 & 게임존. 학급 주점, 푸드트럭 12대, 타임어택 게임존. 10월 16-17일 10:00.">
+
+<link rel="stylesheet" as="style" crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ambient" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="brand" aria-label="대신고 축제 홈">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__name"><b>DAESHIN</b><span>FEST 2026</span></span>
+    </a>
+    <nav class="nav__links" aria-label="primary">
+      <a href="index.html#program">프로그램</a>
+      <a href="index.html#cards">이벤트</a>
+      <a href="index.html#manifesto">소개</a>
+      <a href="index.html#footer">오시는 길</a>
+    </nav>
+    <div class="nav__cta">
+      <span class="badge-date"><span class="dot"></span>10.16 — 17, 2026</span>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="menuOverlay">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line class="line" x1="4" y1="7" x2="20" y2="7"/><line class="line" x1="4" y1="12" x2="20" y2="12"/><line class="line" x1="4" y1="17" x2="20" y2="17"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menuOverlay" role="dialog" aria-modal="true" aria-label="사이트 메뉴">
+  <div class="menu-panel">
+    <button class="menu-panel__close" id="menuClose" aria-label="메뉴 닫기"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+    <div class="menu-panel__label">Festival Menu</div>
+    <ul class="menu-list">
+      <li><a href="index.html#hero"      data-close><span class="idx">01</span>홈</a></li>
+      <li><a href="index.html#manifesto" data-close><span class="idx">02</span>축제 소개</a></li>
+      <li><a href="index.html#cards"     data-close><span class="idx">03</span>이벤트</a></li>
+      <li><a href="index.html#program"   data-close><span class="idx">04</span>프로그램</a></li>
+      <li><a href="index.html#footer"    data-close><span class="idx">05</span>오시는 길</a></li>
+    </ul>
+    <div class="menu-foot">대전대신고등학교 학생회 주최<br>2026.10.16(금) ~ 17(토), 대전광역시 서구</div>
+  </div>
+</div>
+
+<section class="event-hero event-hero--food" id="hero">
+  <div class="event-hero__art"><span class="shape s1"></span><span class="shape s2"></span></div>
+  <div class="event-hero__inner">
+    <a href="index.html" class="back-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>전체 프로그램으로</a>
+    <div class="event-hero__tag">02 / 06, 부스</div>
+    <h1 class="event-hero__title">푸드 부스 &amp; <span class="grad">게임존</span></h1>
+    <p class="event-hero__sub">학급별로 꾸린 주점과 푸드트럭, 체험 부스가 교내 골골이 펼쳐집니다. 닭꼬치부터 떡볶이까지, 한 바퀴 돌면 배가 부릅니다.</p>
+    <div class="event-hero__meta">
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>10.16 — 17, 10:00 — 17:00</span>
+      <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>교내 중정, 본관 앞 골목</span>
+    </div>
+  </div>
+</section>
+
+<section class="detail">
+  <div class="detail__grid">
+    <div class="detail__body reveal reveal--left">
+      <p class="detail__lead">교정이 하나의 <em>야시장</em>이 되는 이틀. 50개 넘는 부스가 골목을 따라 늘어섭니다.</p>
+      <p>푸드 부스는 학급 단위로 신청받아 운영됩니다. 닭꼬치, 떡볶이, 셔프 테이블까지 종류도 다양하고, 외부에서 들어오는 푸드트럭 12대가 메인 중정에 집결합니다. 음식 외에도 타임어택 게임존, 탈출 부스, 굿즈 판매 부스가 골목 곳곳에 자리합니다.</p>
+      <p>모든 부스는 학생 자치 운영으로, 학급별로 부스 하나를 맡아 직접 기획하고 운영합니다. 결제는 현금과 행사 전용 쿠폰 모두 가능합니다.</p>
+
+      <h3>부스 안내</h3>
+      <div class="booths stagger">
+        <div class="booth"><div class="booth__cat">FOOD</div><div class="booth__name">학급 주점</div><div class="booth__desc">1-3학년 학급별 닭꼬치, 떡볶이, 핫도그 등 30개 부스</div></div>
+        <div class="booth"><div class="booth__cat">FOOD</div><div class="booth__name">푸드트럭</div><div class="booth__desc">외부 푸드트럭 12대. 중정 집결</div></div>
+        <div class="booth"><div class="booth__cat">FOOD</div><div class="booth__name">카페 &amp; 디저트</div><div class="booth__desc">커피, 버블티, 수제 쿠키 부스 6개</div></div>
+        <div class="booth"><div class="booth__cat">GAME</div><div class="booth__name">타임어택 게임존</div><div class="booth__desc">제한 시간 안에 클리어하는 미니 게임 4종</div></div>
+        <div class="booth"><div class="booth__cat">GAME</div><div class="booth__name">탈출 부스</div><div class="booth__desc">교실 한 칸을 활용한 방탈출 체험</div></div>
+        <div class="booth"><div class="booth__cat">SHOP</div><div class="booth__name">굿즈 &amp; 리플렛</div><div class="booth__desc">축제 기념 굿즈, 스티커, 엽서 판매</div></div>
+      </div>
+
+      <h3>이용 안내</h3>
+      <ul class="rules stagger">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg><div><b>결제 방식</b><span>현금과 행사 전용 쿠폰 모두 사용. 쿠폰은 본관 앞 안내소에서 환전 가능합니다.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg><div><b>쓰레기 분리수거</b><span>각 부스 옆에 분리수거함이 비치되어 있습니다. 일회용기는 지정함에 버려주세요.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg><div><b>부스 운영 시간</b><span>낮 부스는 10:00부터 17:00까지 운영. 일부 학급 주점은 밤무대 시간까지 연장 운영합니다.</span></div></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6L11 15l-5-5"/></svg><div><b>게임존 참가</b><span>게임존은 참가권(1회 500원)으로 참여. 3회 클리어 시 굿즈 지급.</span></div></li>
+      </ul>
+    </div>
+
+    <aside class="info-stack stagger">
+      <div class="info-card">
+        <div class="info-card__label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>운영 시간</div>
+        <div class="info-card__value"><b>10.16 — 17</b><br>10:00 — 17:00</div>
+        <div class="info-card__hint">학급 주점 일부는 21:00까지 연장</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card__label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>위치</div>
+        <div class="info-card__value">교내 중정 &amp; 본관 앞 골목</div>
+        <div class="info-card__hint">푸드트럭은 중정에 집결</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card__label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>결제 방식</div>
+        <div class="info-card__value">현금 &amp; 행사 쿠폰</div>
+        <div class="info-card__hint">쿠폰 환전: 본관 앞 안내소</div>
+      </div>
+      <div class="info-card">
+        <div class="info-card__label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>부스 수</div>
+        <div class="info-card__value">50+ 부스</div>
+        <div class="info-card__hint">학급 30, 푸드트럭 12, 체험 8</div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<nav class="event-nav">
+  <div class="event-nav__inner">
+    <span class="event-nav__label">다른 프로그램 보기</span>
+    <div class="event-nav__links">
+      <a href="event-opening.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>이전: 개막 공연</a>
+      <a href="event-exhibition.html">다음: 학생 전시<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</nav>
+
+<footer class="footer" id="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="brand"><span class="brand__mark" aria-hidden="true"></span><span class="brand__name"><b>DAESHIN</b><span>FEST 2026</span></span></a>
+      <p>대전대신고등학교 학생회가 주최하고 학생들이 직접 기획한 2026 가을 축제. 이틀간 학교가 하나의 무대가 됩니다.</p>
+    </div>
+    <div class="footer__col"><h4>축제</h4><ul><li><a href="index.html#cards">이벤트</a></li><li><a href="index.html#program">프로그램</a></li><li><a href="index.html#manifesto">축제 소개</a></li><li><a href="#">타임라인</a></li></ul></div>
+    <div class="footer__col"><h4>학교</h4><ul><li><a href="#">대전대신고등학교</a></li><li><a href="#">학생회</a></li><li><a href="#">동아리</a></li><li><a href="#">학교 소식</a></li></ul></div>
+    <div class="footer__col"><h4>오시는 길</h4><ul><li><a href="#">대전광역시 서구</a></li><li><a href="#">버스 / 지하철 안내</a></li><li><a href="#">주차 안내</a></li><li><a href="#">문의하기</a></li></ul></div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 대전대신고등학교 학생회. All rights reserved.</span>
+    <div class="socials" aria-label="소셜 링크">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+      <a href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3l-7 8 8 10h-6.2l-4.5-5.7L5 21H2l7.5-8.6L2 3h6.3l4 5.4L17.5 3zm-1 16h1.7L7.6 4.8H5.8L16.5 19z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Dependencies
+web/node_modules/
+web/.vite/
+
+# Build output
+web/dist/
+
+# Skills & agent metadata
+.agents/
+skills-lock.json
+
+# OpenCode / MCP config (contains anon keys, keep local)
+opencode.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp / archives
+*.zip
+*.log
+.local/
+
+# Supabase local (if added later)
+supabase/
